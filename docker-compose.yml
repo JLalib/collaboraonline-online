@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  collabora:
+    image: ghcr.io/collaboraonline/online:nightly
+    container_name: collabora
+    ports:
+      - "9980:9980"
+    restart: unless-stopped
+    # Añada variables de entorno, volúmenes y configuración según necesidades
+    # environment:
+    #   - domain=nextcloud\\.example\\.com
+    #   - extra_params=--o:ssl.enable=false --o:ssl.termination=true
+    # volumes:
+    #   - ./data:/opt/cool/data
